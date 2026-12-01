@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สมัครสมาชิก</title>
+</head>
+
+<body>
+    <h1>สมัครสมาชิก</h1>
+    <p>กรุณากรอกข้อมูลให้ครบถ้วน ช่องที่มี * หมายถึงจำเป็นต้องกรอก</p>
+    <form>
+        <fieldset>
+            <legend>ข้อมูลส่วนตัว</legend>
+            <p>
+                <label for="fname">ชื่อ *:</label><br>
+                <input type="text" id="fname" name="fname" required placeholder="Somchai_ku" minlength="2"
+                    maxlength="20"><br>
+                <label for="email">อีเมล *:</label><br>
+                <input type="email" id="email" name="email" required placeholder="name@ku.th" autocomplete="email"><br>
+                <label for="password">รหัสผ่าน *:</label><br>
+                <input type="password" id="password" name="password" required><br>
+                <input type="submit" value="สมัครสมาชิก">
+            </p>
+
+        </fieldset>
+        <!--2. ข้อมูลส่วนตัว-->
+        <fieldset>
+            <legend>ข้อมูลส่วนตัว</legend>
+            <p>
+                <label for="fname">ชื่อ-นามสกุล </label><br>
+                <input type="text" id="fname" name="fname" required placeholder="Somchai_ku" minlength="2"
+                    maxlength="20"><br>
+            </p>
+            <p>
+                <label for="gender">เพศ :</label><br>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">ชาย</label><br>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">หญิง</label><br>
+                <input type="radio" id="other" name="gender" value="other">
+                <label for="other">อื่น ๆ</label>
+            <p>
+            <p>
+                <label for=" password">วันเกิด :</label><br>
+                <input type="date" id="password" name="password" required>
+            </p>
+            <p>
+                <label for="gender">เบอร์โทรศัพท์ :</label><br>
+                <input type="tel" id="gender" name="gender" required placeholder="081-234-5678">
+            </p>
+            
+            <p>
+                <label for="">ชั้นปี</label>
+                <input type="number" id="" name="" min="1" max="4">
+            </p>
+            <p>
+                <label for="">สาขาวิชา</label>
+                <input type="text" id="" name="" placeholder="วิศวกรรมคอมพิวเตอร์">
+            </p>
+            <p>
+                <label for="province">จังหวัด :</label><br>
+                <select id="province" name="province">
+                    <option value="bangkok">กรุงเทพมหานคร</option>
+                    <option value="chiangmai">เชียงใหม่</option>
+                    <option value="phuket">ภูเก็ต</option>
+                </select>
+            </p>
+            <p>
+                <label for="">เว็บไซต์ :</label>
+                <input type="url" id="" name="" placeholder="https://www.example.com">
+            </p>
+
+        </fieldset>
+        <!--3. ความสนใจและการตั้งค่า-->
+        <fieldset>
+            <legend>ความสนใจและการตั้งค่า</legend>
+            <p>
+                <label for="interest">หัวข้อที่สนใจ</label><br>
+                <input type="checkbox" id="interest1" name="interest" value="interest1">
+                <label for="interest1">Web Development</label><br>
+                <input type="checkbox" id="interest2" name="interest" value="interest2">
+                <label for="interest2">Mobile Development</label><br>
+                <input type="checkbox" id="interest3" name="interest" value="interest3">
+                <label for="interest3">Design</label><br>
+                <input type="checkbox" id="interest4" name="interest" value="interest4">
+                <label for="interest4">AI</label><br>
+            </p>
+            <p>
+                <label for="">การตั้งค่าความเป็นส่วนตัว :</label><br>
+                <input type="radio" id="" name="" value="">
+                <label for="">สาธารณะ</label><br>
+                <input type="radio" id="" name="" value="">
+                <label for="">ส่วนตัว</label><br>
+            </p>
+        </fieldset>
+    </form>
+
+</body>
+
+</html>
