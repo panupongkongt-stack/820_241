@@ -15,20 +15,26 @@
             max-width: 450px;
             margin: 40px auto;
         }
+
         h1 {
             font-size: 25px;
             font-weight: bold;
         }
-        input, select, button {
+
+        input,
+        select,
+        button {
             width: 100%;
             padding: 10px;
             margin: 5px 0 15px 0;
             border: 1px solid #ccc;
         }
+
         input[type="checkbox"] {
             width: auto;
-            margin-right: 10px; 
+            margin-right: 10px;
         }
+
         button[type="submit"] {
             background-color: #2ea44f;
             color: white;
@@ -52,12 +58,16 @@
             <input type="email" id="email" name="email" required placeholder="Email" autocomplete="email"><br><br>
 
             <label for="password">Password*</label><br>
-            <input type="password" id="password" name="password" required placeholder="Password" autocomplete="current-password"><br>
-            <small>Password should be at least 15 characters OR at least 8 characters including a number and a lowercase letter.</small><br><br>
+            <input type="password" id="password" name="password" required placeholder="Password"
+                autocomplete="current-password"><br>
+            <small>Password should be at least 15 characters OR at least 8 characters including a number and a lowercase
+                letter.</small><br><br>
 
             <label for="username">Username*</label><br>
-            <input type="text" id="username" name="username" required placeholder="Username" autocomplete="username"><br>
-            <small>Username may only contain alphanumeric characters or single hyphens, and cannot begin or end with a hyphen.</small><br><br>
+            <input type="text" id="username" name="username" required placeholder="Username"
+                autocomplete="username"><br>
+            <small>Username may only contain alphanumeric characters or single hyphens, and cannot begin or end with a
+                hyphen.</small><br><br>
 
             <label for="country">Your Country/Region*</label><br>
             <select id="country" name="country" required>
@@ -65,7 +75,8 @@
                 <option value="usa">United States</option>
                 <option value="uk">United Kingdom</option>
             </select><br>
-            <small>For compliance reasons, we're required to collect country information to send you occasional updates and announcements.</small><br><br>
+            <small>For compliance reasons, we're required to collect country information to send you occasional updates
+                and announcements.</small><br><br>
 
             <label>Email preferences</label><br>
             <input type="checkbox" id="email_preferences" name="email_preferences">
